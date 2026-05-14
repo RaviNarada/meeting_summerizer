@@ -1,0 +1,12 @@
+Team Meeting Transcript:
+
+John: We need to launch the new feature by next Friday.
+Sarah: The backend is almost ready, but testing is pending.
+Mike: I will handle the frontend bugs by Wednesday.
+
+Decision:
+- Launch deadline is next Friday.
+
+Action Items:
+- Sarah to complete testing
+- Mike to fix frontend bugs

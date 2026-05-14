@@ -1,0 +1,147 @@
+Meeting Title: Product Strategy & Q3 Planning
+Date: March 18, 2026
+Duration: 2 hours
+Attendees:
+
+Sarah (CEO)
+Rahul (Product Manager)
+Anita (Engineering Lead)
+Vikram (Marketing Head)
+Neha (Sales Director)
+Arjun (Customer Success)
+1. Opening Remarks
+
+Sarah kicked off the meeting by emphasizing the importance of aligning all teams for Q3. She highlighted that while growth in Q2 was strong (18% increase in revenue), customer retention dipped slightly, which needs immediate attention.
+
+2. Review of Q2 Performance
+2.1 Product Metrics (Rahul)
+Monthly Active Users (MAU): Increased by 25%
+Daily Active Users (DAU): Increased by 15%
+Feature adoption:
+New dashboard: 60% adoption
+AI assistant: Only 18% adoption (below expectations)
+Churn rate increased from 4% to 6%
+
+Discussion:
+
+Low adoption of AI assistant attributed to lack of onboarding and unclear value proposition.
+Anita mentioned technical bugs reported in early versions.
+2.2 Sales Performance (Neha)
+Total revenue: ₹12.5 crore (above target)
+Enterprise deals: 5 major wins
+Key challenge: longer sales cycles (avg. increased from 45 → 62 days)
+
+Concerns:
+
+Prospects asking for more integrations before committing
+Pricing objections from mid-market clients
+2.3 Marketing Performance (Vikram)
+Campaign ROI improved by 12%
+Paid ads performing well, but organic traffic declined by 8%
+Social media engagement steady, but not translating into conversions
+
+Actionable Insight:
+
+Need stronger content strategy and SEO investment
+3. Customer Feedback Summary (Arjun)
+Top complaints:
+Complex onboarding process
+Slow performance on mobile
+Lack of integrations (Slack, CRM tools)
+Positive feedback:
+Clean UI
+Reliable core features
+
+Key Insight:
+Customers love the product once onboarded, but many drop off before reaching that stage.
+
+4. Product Roadmap Discussion (Rahul + Anita)
+4.1 Proposed Priorities for Q3
+Improve onboarding experience
+Fix performance issues (especially mobile)
+Launch integrations:
+Slack
+Salesforce
+Revamp AI assistant feature
+4.2 Engineering Constraints (Anita)
+Team bandwidth is limited
+Current sprint capacity allows:
+2 major features OR
+1 major + 2 medium improvements
+
+Risks:
+
+Adding too many integrations may delay core improvements
+Technical debt needs addressing
+4.3 Debate
+Vikram pushed for integrations (sales enablement)
+Arjun argued onboarding should be top priority (customer retention)
+Neha supported integrations for closing deals faster
+
+Resolution:
+
+Phase approach:
+Month 1: Onboarding + performance fixes
+Month 2–3: Integrations + AI improvements
+5. AI Assistant Strategy
+5.1 Current Issues
+Low usage (18%)
+Users unclear about benefits
+Poor onboarding and discoverability
+5.2 Proposed Improvements
+Add guided tutorials
+Improve UI visibility
+Use-case driven prompts
+
+Sarah’s Input:
+AI should not be a “feature,” but a core differentiator. Needs repositioning in marketing and product experience.
+
+6. Go-To-Market Strategy (Vikram + Neha)
+6.1 Marketing Plans
+Launch new campaign focused on “ease of use”
+Invest in SEO and educational content
+Customer case studies
+6.2 Sales Strategy
+Target enterprise clients with integration-heavy pitch
+Introduce flexible pricing tiers
+Shorten sales cycle via better demos
+7. Key Decisions Made
+Onboarding improvement is top priority for Q3
+Mobile performance fixes to be completed in first 4 weeks
+Slack integration prioritized over others
+AI assistant redesign approved
+Marketing to shift messaging toward simplicity and outcomes
+8. Action Items
+
+Rahul (Product):
+
+Finalize Q3 roadmap by March 22
+Define onboarding improvements
+
+Anita (Engineering):
+
+Share sprint plan by March 20
+Start performance optimization immediately
+
+Vikram (Marketing):
+
+Draft new campaign strategy within 1 week
+Begin SEO revamp
+
+Neha (Sales):
+
+Prepare updated sales pitch with integration focus
+Collect top objections from prospects
+
+Arjun (Customer Success):
+
+Create onboarding feedback report
+Identify churn patterns in detail
+9. Risks & Concerns
+Overloading engineering team
+Delays in integration timelines
+AI feature may still underperform if not positioned correctly
+Competition launching similar features
+10. Closing Remarks
+
+Sarah concluded by stressing execution speed and cross-team collaboration. She emphasized that Q3 will be critical for setting up long-term growth and market positioning.

@@ -1,0 +1,23 @@
+Team Weekly Sync - March 18
+
+John: Let's start with updates. Marketing campaign performance?
+Sarah: Click-through rates improved by 12%, but conversions are flat.
+Mike: Could be due to landing page issues.
+Sarah: Yes, bounce rate is high.
+
+John: Engineering updates?
+Alex: Deployment pipeline failed twice this week.
+John: Why?
+Alex: Configuration mismatch in staging.
+
+Discussion:
+- Need better testing before deployment.
+- Marketing and product need alignment on landing pages.
+
+Conclusion:
+- Investigate landing page UX.
+- Fix deployment pipeline issues.
+
+Actions:
+- Alex: Fix pipeline by Monday.
+- Sarah: Share campaign data with product team.

@@ -1,0 +1,25 @@
+Meeting Title: Product Roadmap Discussion
+Date: March 12, 2026
+Attendees: Alice, Bob, Charlie
+
+Agenda:
+1. Review Q1 goals
+2. Discuss new feature ideas
+3. Assign action items
+
+Notes:
+- Q1 goals are 70% completed.
+- Alice suggested adding dark mode.
+- Bob proposed improving onboarding flow.
+- Charlie raised concerns about server costs.
+
+Decisions:
+- Prioritize onboarding improvements first.
+- Dark mode scheduled for Q3.
+
+Action Items:
+- Bob: Create onboarding prototypes by March 20.
+- Alice: Research dark mode feasibility.
+- Charlie: Analyze infrastructure cost.
+
+Next Meeting: March 25, 2026

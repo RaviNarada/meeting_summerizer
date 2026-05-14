@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-community
+langchain-ollama
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+chromadb
+python-dotenv
+tiktoken
+sentence-transformers
+protobuf==3.20.0
+torch
+torchvision
+plotly
+pandas
